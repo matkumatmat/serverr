@@ -1,0 +1,6 @@
+/target/
+**/target/
+migration/target/
+.env
+docker/
+*.log
